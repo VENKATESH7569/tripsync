@@ -1,0 +1,13 @@
+{
+  "name":"Lake Constance practice trip",
+  "source":"Illustrative driving minutes, prices and meal availability; not live quotes.",
+  "start":"harbour",
+  "places":{
+    "harbour":{"name":"Konstanz harbour","base":"Konstanz","lat":47.661,"lon":9.179,"tags":["waterfront"],"food":["vegetarian","vegan"],"visit":70,"ticket":0,"night":11000},
+    "old-town":{"name":"Meersburg old town","base":"Meersburg","lat":47.695,"lon":9.271,"tags":["old town"],"food":["vegetarian","vegan"],"visit":100,"ticket":0,"night":12000},
+    "museum":{"name":"Friedrichshafen museum stop","base":"Friedrichshafen","lat":47.65,"lon":9.483,"tags":["museum"],"food":["vegetarian"],"visit":110,"ticket":1400,"night":12500},
+    "island":{"name":"Lindau island walk","base":"Lindau","lat":47.546,"lon":9.684,"tags":["walk","waterfront"],"food":["vegetarian","vegan"],"visit":100,"ticket":0,"night":13000},
+    "garden":{"name":"Überlingen lakeside gardens","base":"Überlingen","lat":47.766,"lon":9.154,"tags":["garden","walk"],"food":["vegetarian","vegan"],"visit":80,"ticket":600,"night":11500}
+  },
+  "minutes":[[0,50,80,105,45],[50,0,30,55,20],[80,30,0,35,50],[105,55,35,0,75],[45,20,50,75,0]]
+}
